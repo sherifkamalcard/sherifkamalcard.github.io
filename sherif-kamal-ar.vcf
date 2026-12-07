@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=utf-8:كمال;شريف;;;
+FN;CHARSET=utf-8:شريف كمال
+NICKNAME;CHARSET=utf-8:Sherif Kamal
+ORG;CHARSET=utf-8:اتصالات الإمارات
+TITLE;CHARSET=utf-8:رئيس تنفيذ الأعمال والحوكمة
+TEL;TYPE=CELL,VOICE:+971501861142
+EMAIL;TYPE=WORK,INTERNET:skhassan@etisalat.ae
+END:VCARD
